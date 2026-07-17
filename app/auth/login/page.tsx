@@ -2,7 +2,7 @@
 
 import type React from "react"
 
-import { createClient } from "@/lib/supabase/client"
+import { saveAuthPending } from "@/lib/auth-pending"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
@@ -20,20 +20,11 @@ export default function LoginPage() {
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault()
-    const supabase = createClient()
     setIsLoading(true)
     setError(null)
 
-    try {
-      const { error } = await supabase.auth.signInWithPassword({ email, password })
-      if (error) throw error
-      router.push("/conta")
-      router.refresh()
-    } catch (error: unknown) {
-      setError(error instanceof Error ? traduzErro(error.message) : "Ocorreu um erro")
-    } finally {
-      setIsLoading(false)
-    }
+    saveAuthPending({ action: "login", email, password })
+    router.push("/auth/loading?action=login")
   }
 
   return (
@@ -96,10 +87,4 @@ export default function LoginPage() {
       </div>
     </div>
   )
-}
-
-function traduzErro(msg: string): string {
-  if (msg.includes("Invalid login credentials")) return "E-mail ou senha incorretos."
-  if (msg.includes("Email not confirmed")) return "Confirme seu e-mail antes de entrar."
-  return msg
 }
