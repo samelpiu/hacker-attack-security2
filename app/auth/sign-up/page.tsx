@@ -25,7 +25,7 @@ export default function SignUpPage() {
     setError(null)
 
     if (password !== repeatPassword) {
-      setError("As senhas nao coincidem.")
+      setError("As senhas não coincidem.")
       setIsLoading(false)
       return
     }
@@ -50,7 +50,7 @@ export default function SignUpPage() {
         <div className="rounded-2xl border border-border bg-card p-8">
           <h1 className="text-2xl font-bold text-foreground">Criar conta</h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Cadastre-se para salvar e acompanhar suas analises de seguranca.
+            Cadastre-se para salvar e acompanhar suas análises de segurança.
           </p>
 
           <form onSubmit={handleSignUp} className="mt-6 flex flex-col gap-5">
@@ -100,7 +100,7 @@ export default function SignUpPage() {
           </form>
 
           <div className="mt-6 text-center text-sm text-muted-foreground">
-            Ja tem uma conta?{" "}
+            Já tem uma conta?{" "}
             <Link href="/auth/login" className="font-medium text-primary underline-offset-4 hover:underline">
               Entrar
             </Link>

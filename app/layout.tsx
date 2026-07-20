@@ -7,8 +7,8 @@ const _inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const _jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" });
 
 export const metadata: Metadata = {
-  title: 'ShieldCheck - Sistema de Seguranca Contra Ataques',
-  description: 'Verifique se seu email, numero de telefone ou dispositivos foram comprometidos. Proteja-se contra hackers com monitoramento em tempo real.',
+  title: 'ShieldCheck - Sistema de Segurança Contra Ataques',
+  description: 'Verifique se seu e-mail, número de telefone ou dispositivos foram comprometidos. Proteja-se contra hackers com monitoramento em tempo real.',
   generator: 'v0.app',
   icons: {
     icon: '/icon.svg',

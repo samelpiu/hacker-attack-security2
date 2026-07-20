@@ -74,7 +74,7 @@ export function SearchForm() {
           disabled={!query.trim()}
           className="h-12 gap-2 bg-primary px-6 text-primary-foreground hover:bg-primary/90"
         >
-          Iniciar Analise
+          Iniciar Análise
           <ArrowRight className="h-4 w-4" />
         </Button>
       </form>

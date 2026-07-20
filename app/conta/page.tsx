@@ -59,22 +59,22 @@ export default async function ContaPage() {
           <Button asChild className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
             <Link href="/#inicio">
               <Search className="h-4 w-4" />
-              Nova analise
+              Nova análise
             </Link>
           </Button>
         </div>
 
         <section className="mt-10">
-          <h2 className="mb-4 text-lg font-semibold text-foreground">Historico de analises</h2>
+          <h2 className="mb-4 text-lg font-semibold text-foreground">Histórico de análises</h2>
 
           {scans.length === 0 ? (
             <div className="flex flex-col items-center gap-3 rounded-2xl border border-dashed border-border bg-card/50 p-12 text-center">
               <Clock className="h-8 w-8 text-muted-foreground" />
               <p className="text-sm text-muted-foreground">
-                Voce ainda nao fez nenhuma analise. Suas verificacoes aparecerao aqui.
+                Você ainda não fez nenhuma análise. Suas verificações aparecerão aqui.
               </p>
               <Button asChild size="sm" className="mt-1 bg-primary text-primary-foreground hover:bg-primary/90">
-                <Link href="/#inicio">Fazer primeira analise</Link>
+                <Link href="/#inicio">Fazer primeira análise</Link>
               </Button>
             </div>
           ) : (

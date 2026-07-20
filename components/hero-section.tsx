@@ -13,12 +13,12 @@ export function HeroSection() {
           </div>
 
           <h1 className="text-balance text-4xl font-bold tracking-tight text-foreground lg:text-5xl">
-            Descubra se voce ja foi <span className="text-primary">alvo de hackers</span>
+            Descubra se você já foi <span className="text-primary">alvo de hackers</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-pretty leading-relaxed text-muted-foreground lg:text-lg">
-            Verifique se seu e-mail ou numero de telefone apareceram em vazamentos de dados publicos.
-            Receba um relatorio detalhado e proteja-se antes que seja tarde.
+            Verifique se seu e-mail ou número de telefone apareceram em vazamentos de dados públicos.
+            Receba um relatório detalhado e proteja-se antes que seja tarde.
           </p>
 
           <div className="mt-8">
@@ -29,7 +29,7 @@ export function HeroSection() {
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted-foreground">
             <div className="flex items-center gap-1.5">
               <ShieldCheck className="h-4 w-4 text-primary" />
-              <span>Verificacao gratuita</span>
+              <span>Verificação gratuita</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Lock className="h-4 w-4 text-primary" />
@@ -37,7 +37,7 @@ export function HeroSection() {
             </div>
             <div className="flex items-center gap-1.5">
               <Zap className="h-4 w-4 text-primary" />
-              <span>Relatorio instantaneo</span>
+              <span>Relatório instantâneo</span>
             </div>
           </div>
         </div>
@@ -60,7 +60,7 @@ export function HeroSection() {
               </div>
               <div>
                 <p className="font-semibold text-foreground">3 vazamentos encontrados</p>
-                <p className="text-sm text-muted-foreground">Score de seguranca: 32/100</p>
+                <p className="text-sm text-muted-foreground">Score de segurança: 32/100</p>
               </div>
             </div>
 
@@ -68,7 +68,7 @@ export function HeroSection() {
               {[
                 { label: "LinkedIn (2021)", tag: "ALTA", danger: true },
                 { label: "Facebook (2021)", tag: "ALTA", danger: true },
-                { label: "Adobe (2013)", tag: "MEDIA", danger: false },
+                { label: "Adobe (2013)", tag: "MÉDIA", danger: false },
               ].map((item) => (
                 <div
                   key={item.label}
@@ -90,7 +90,7 @@ export function HeroSection() {
             </div>
 
             <p className="mt-4 text-center text-xs text-muted-foreground">
-              Exemplo de relatorio - faca sua analise para ver o seu
+              Exemplo de relatório — faça sua análise para ver o seu
             </p>
           </div>
         </div>

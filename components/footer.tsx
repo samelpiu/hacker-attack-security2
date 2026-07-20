@@ -11,7 +11,7 @@ export function Footer() {
               <span className="text-lg font-bold text-foreground">ShieldCheck</span>
             </div>
             <p className="mt-3 leading-relaxed text-sm text-muted-foreground">
-              Sistema avancado de seguranca digital para proteger sua identidade contra ameacas ciberneticas.
+              Sistema avançado de segurança digital para proteger sua identidade contra ameaças cibernéticas.
             </p>
           </div>
 
@@ -26,9 +26,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Seguranca</h4>
+            <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Segurança</h4>
             <ul className="mt-3 flex flex-col gap-2">
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Politica de Privacidade</a></li>
+              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Política de Privacidade</a></li>
               <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Termos de Uso</a></li>
               <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Como Proteger-se</a></li>
               <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">FAQ</a></li>
@@ -39,9 +39,9 @@ export function Footer() {
             <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Contato</h4>
             <ul className="mt-3 flex flex-col gap-2">
               <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Suporte</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Reportar Ameaca</a></li>
+              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Reportar Ameaça</a></li>
               <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Blog</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Sobre Nos</a></li>
+              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Sobre Nós</a></li>
             </ul>
           </div>
         </div>
@@ -52,7 +52,7 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-1 text-xs text-muted-foreground">
             <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-primary" />
-            Sistemas operacionais - Monitoramento ativo
+            Sistemas operacionais — Monitoramento ativo
           </div>
         </div>
       </div>

@@ -47,7 +47,7 @@ export function LoginSuggestion() {
           <div>
             <p className="font-semibold text-foreground">Bem-vindo de volta!</p>
             <p className="mt-0.5 text-sm text-muted-foreground">
-              Entre na sua conta para salvar e acompanhar o historico das suas analises de seguranca.
+              Entre na sua conta para salvar e acompanhar o histórico das suas análises de segurança.
             </p>
           </div>
         </div>

@@ -49,7 +49,7 @@ export function CountryCodeSelect({ value, onChange }: CountryCodeSelectProps) {
           })
         }}
         className="flex h-12 items-center gap-2 rounded-md border border-border bg-background px-3 text-foreground transition-colors hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-        aria-label="Selecionar codigo do pais"
+        aria-label="Selecionar código do país"
         aria-expanded={open}
       >
         <span className="text-lg leading-none">{value.flag}</span>
@@ -66,14 +66,14 @@ export function CountryCodeSelect({ value, onChange }: CountryCodeSelectProps) {
                 ref={inputRef}
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Buscar pais ou codigo..."
+                placeholder="Buscar país ou código..."
                 className="h-10 w-full rounded-md border border-border bg-background pl-9 pr-3 text-sm text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               />
             </div>
           </div>
           <ul className="max-h-64 overflow-y-auto p-1" role="listbox">
             {filtered.length === 0 && (
-              <li className="px-3 py-6 text-center text-sm text-muted-foreground">Nenhum pais encontrado</li>
+              <li className="px-3 py-6 text-center text-sm text-muted-foreground">Nenhum país encontrado</li>
             )}
             {filtered.map((country) => {
               const selected = country.code === value.code
