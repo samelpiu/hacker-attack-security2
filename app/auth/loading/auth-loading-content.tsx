@@ -12,7 +12,7 @@ import { clearAuthPending, readAuthPending, type AuthPendingAction } from "@/lib
 function traduzErro(msg: string): string {
   if (msg.includes("Invalid login credentials")) return "E-mail ou senha incorretos."
   if (msg.includes("Email not confirmed")) return "Confirme seu e-mail antes de entrar."
-  if (msg.includes("User already registered")) return "Este e-mail ja esta cadastrado."
+  if (msg.includes("User already registered")) return "Este e-mail já está cadastrado."
   return msg
 }
 
@@ -26,7 +26,7 @@ export function AuthLoadingContent() {
   const isSignup = action === "signup"
   const title = isSignup ? "Criando sua conta..." : "Entrando..."
   const description = isSignup
-    ? "Estamos configurando sua conta e preparando tudo para voce."
+    ? "Estamos configurando sua conta e preparando tudo para você."
     : "Aguarde enquanto verificamos suas credenciais."
 
   useEffect(() => {
@@ -105,7 +105,7 @@ export function AuthLoadingContent() {
           </Link>
 
           <div className="rounded-2xl border border-border bg-card p-8 text-center">
-            <h1 className="text-2xl font-bold text-foreground">Nao foi possivel continuar</h1>
+            <h1 className="text-2xl font-bold text-foreground">Não foi possível continuar</h1>
             <p className="mt-2 rounded-lg border border-destructive/30 bg-destructive/10 px-3 py-2 text-sm text-destructive">
               {error}
             </p>

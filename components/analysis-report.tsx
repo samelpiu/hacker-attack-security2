@@ -24,8 +24,8 @@ const scanSteps = [
   "Conectando ao Have I Been Pwned...",
   "Cruzando o alvo com registros expostos...",
   "Verificando bases de vazamentos conhecidas...",
-  "Calculando o nivel de exposicao...",
-  "Gerando relatorio de seguranca...",
+  "Calculando o nível de exposição...",
+  "Gerando relatório de segurança...",
 ]
 
 export function AnalysisReport({ tipo, query }: { tipo: string; query: string }) {
@@ -57,7 +57,7 @@ export function AnalysisReport({ tipo, query }: { tipo: string; query: string })
           if (cancelled) return
           clearInterval(stepTimer)
           if (!res.ok) {
-            setError(data?.error ?? "Nao foi possivel concluir a analise.")
+            setError(data?.error ?? "Não foi possível concluir a análise.")
           } else {
             setResult(data as ScanResult)
           }
@@ -65,7 +65,7 @@ export function AnalysisReport({ tipo, query }: { tipo: string; query: string })
       } catch {
         if (cancelled) return
         clearInterval(stepTimer)
-        setError("Falha de conexao ao realizar a analise. Tente novamente.")
+        setError("Falha de conexão ao realizar a análise. Tente novamente.")
       }
     }
 
@@ -101,7 +101,7 @@ function ScanningView({ step, query, tipo }: { step: number; query: string; tipo
           <Loader2 className="h-10 w-10 animate-spin text-primary" />
         </div>
       </div>
-      <h1 className="mt-8 text-2xl font-bold text-foreground">Analisando seguranca</h1>
+      <h1 className="mt-8 text-2xl font-bold text-foreground">Analisando segurança</h1>
       <p className="mt-2 text-sm text-muted-foreground">
         {typeLabels[tipo] ?? "Alvo"}: <span className="font-mono text-foreground">{query}</span>
       </p>
@@ -125,7 +125,7 @@ function ErrorView({ message }: { message: string }) {
       <div className="flex h-20 w-20 items-center justify-center rounded-full border border-destructive/20 bg-destructive/10">
         <AlertTriangle className="h-9 w-9 text-destructive" />
       </div>
-      <h1 className="mt-6 text-2xl font-bold text-foreground">Nao foi possivel analisar</h1>
+      <h1 className="mt-6 text-2xl font-bold text-foreground">Não foi possível analisar</h1>
       <p className="mt-2 max-w-md text-pretty text-muted-foreground">{message}</p>
       <div className="mt-8 flex gap-3">
         <Button asChild variant="outline" className="gap-2 bg-transparent">
@@ -159,18 +159,18 @@ function InfoView({ result }: { result: ScanResult }) {
         <Button asChild variant="outline" size="sm" className="gap-2 bg-transparent">
           <Link href="/#inicio">
             <RotateCcw className="h-4 w-4" />
-            Nova analise
+            Nova análise
           </Link>
         </Button>
       </div>
 
-      {/* Cabecalho informativo */}
+      {/* Cabeçalho informativo */}
       <div className="mt-6 flex flex-col items-center gap-5 rounded-2xl border border-warning/30 bg-warning/5 p-8 text-center sm:flex-row sm:items-center sm:gap-6 sm:text-left">
         <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border border-warning/30 bg-warning/10">
           <Info className="h-9 w-9 text-warning" />
         </div>
         <div>
-          <h1 className="text-2xl font-bold text-foreground">Verificacao por telefone indisponivel</h1>
+          <h1 className="text-2xl font-bold text-foreground">Verificação por telefone indisponível</h1>
           <p className="mt-2 max-w-2xl text-pretty text-sm leading-relaxed text-muted-foreground">{result.note}</p>
           <p className="mt-3 font-mono text-sm text-foreground">
             {typeLabels[result.type] ?? "Alvo"}: {result.query}
@@ -183,7 +183,7 @@ function InfoView({ result }: { result: ScanResult }) {
         <div className="flex items-start gap-3">
           <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
           <p className="text-sm text-muted-foreground">
-            Para uma verificacao <span className="font-semibold text-foreground">real e ao vivo</span>, faca a busca
+            Para uma verificação <span className="font-semibold text-foreground">real e ao vivo</span>, faça a busca
             pelo seu e-mail na base oficial do Have I Been Pwned.
           </p>
         </div>
@@ -200,9 +200,9 @@ function InfoView({ result }: { result: ScanResult }) {
             Grandes vazamentos que expuseram telefones
           </h2>
           <p className="mb-4 text-sm text-muted-foreground">
-            Estes sao incidentes reais e publicos. Aparecer aqui{" "}
-            <span className="font-semibold text-foreground">nao significa</span> que o seu numero foi comprometido — sao
-            apenas exemplos conhecidos de exposicao de telefones.
+            Estes são incidentes reais e públicos. Aparecer aqui{" "}
+            <span className="font-semibold text-foreground">não significa</span> que o seu número foi comprometido — são
+            apenas exemplos conhecidos de exposição de telefones.
           </p>
           <div className="flex flex-col gap-3">
             {result.knownBreaches.map((breach, i) => (
@@ -276,7 +276,7 @@ function InfoView({ result }: { result: ScanResult }) {
         <Button asChild className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
           <Link href="/#inicio">
             <RotateCcw className="h-4 w-4" />
-            Fazer nova analise
+            Fazer nova análise
           </Link>
         </Button>
       </div>
@@ -332,7 +332,7 @@ function ReportView({ result }: { result: ScanResult }) {
         <Button asChild variant="outline" size="sm" className="gap-2 bg-transparent">
           <Link href="/#inicio">
             <RotateCcw className="h-4 w-4" />
-            Nova analise
+            Nova análise
           </Link>
         </Button>
       </div>
@@ -341,7 +341,7 @@ function ReportView({ result }: { result: ScanResult }) {
       <div className="mt-6 flex items-center gap-2 rounded-xl border border-primary/20 bg-primary/5 p-4">
         <ShieldCheck className="h-5 w-5 shrink-0 text-primary" />
         <p className="text-sm text-muted-foreground">
-          Verificacao realizada em tempo real na base de dados oficial do{" "}
+          Verificação realizada em tempo real na base de dados oficial do{" "}
           <span className="font-semibold text-foreground">Have I Been Pwned</span>.
         </p>
       </div>
@@ -361,13 +361,13 @@ function ReportView({ result }: { result: ScanResult }) {
               <ShieldAlert className="h-6 w-6 text-destructive" />
             )}
             <h1 className="text-2xl font-bold text-foreground">
-              {safe ? "Voce esta protegido" : `${result.breaches.length} vazamentos encontrados`}
+              {safe ? "Você está protegido" : `${result.breaches.length} vazamentos encontrados`}
             </h1>
           </div>
           <p className="mt-2 max-w-md text-pretty text-muted-foreground">
             {safe
-              ? "Nao encontramos vazamentos relacionados a este alvo. Continue monitorando periodicamente."
-              : "Este dado apareceu em vazamentos de dados publicos. Veja abaixo em quais e o que fazer."}
+              ? "Não encontramos vazamentos relacionados a este alvo. Continue monitorando periodicamente."
+              : "Este dado apareceu em vazamentos de dados públicos. Veja abaixo em quais e o que fazer."}
           </p>
           <p className="mt-3 font-mono text-sm text-foreground">
             {typeLabels[result.type] ?? "Alvo"}: {result.query}
@@ -469,7 +469,7 @@ function ReportView({ result }: { result: ScanResult }) {
       <section className="mt-8">
         <h2 className="mb-4 flex items-center gap-2 text-lg font-semibold text-foreground">
           <ShieldCheck className="h-5 w-5 text-primary" />
-          Recomendacoes de Seguranca
+          Recomendações de Segurança
         </h2>
         <div className="rounded-xl border border-border bg-card p-6">
           <ul className="flex flex-col gap-4">
@@ -492,7 +492,7 @@ function ReportView({ result }: { result: ScanResult }) {
         <Button asChild className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90">
           <Link href="/#inicio">
             <RotateCcw className="h-4 w-4" />
-            Fazer nova analise
+            Fazer nova análise
           </Link>
         </Button>
       </div>
@@ -506,7 +506,7 @@ const guides = [
     icon: KeyRound,
     steps: [
       "Acesse myaccount.google.com/device-activity",
-      "Revise a lista de dispositivos com acesso a sua conta",
+      "Revise a lista de dispositivos com acesso à sua conta",
       "Clique em qualquer aparelho desconhecido e selecione 'Sair'",
     ],
     url: "https://myaccount.google.com/device-activity",
@@ -516,9 +516,9 @@ const guides = [
     provider: "Apple ID (iPhone / iCloud)",
     icon: Smartphone,
     steps: [
-      "Acesse account.apple.com e faca login",
-      "Va ate a secao 'Dispositivos'",
-      "Remova qualquer aparelho que voce nao reconhece",
+      "Acesse account.apple.com e faça login",
+      "Vá até a seção 'Dispositivos'",
+      "Remova qualquer aparelho que você não reconhece",
     ],
     url: "https://account.apple.com",
     cta: "Ver dispositivos Apple",
@@ -528,7 +528,7 @@ const guides = [
     icon: KeyRound,
     steps: [
       "Acesse account.microsoft.com/devices",
-      "Confira os dispositivos vinculados a sua conta",
+      "Confira os dispositivos vinculados à sua conta",
       "Remova acessos suspeitos e altere a senha",
     ],
     url: "https://account.microsoft.com/devices",
@@ -544,8 +544,8 @@ function SecurityGuide() {
         Verifique seus dispositivos conectados
       </h2>
       <p className="mb-4 max-w-2xl text-sm text-muted-foreground">
-        Por seguranca, nenhum site consegue (nem deveria) listar os aparelhos logados na sua conta. Somente voce, logado
-        na sua propria conta, pode ver e desconectar dispositivos. Siga os guias oficiais abaixo:
+        Por segurança, nenhum site consegue (nem deveria) listar os aparelhos logados na sua conta. Somente você, logado
+        na sua própria conta, pode ver e desconectar dispositivos. Siga os guias oficiais abaixo:
       </p>
       <div className="grid gap-4 md:grid-cols-3">
         {guides.map((g) => (

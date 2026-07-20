@@ -23,7 +23,7 @@ export default async function AuthErrorPage({
           </div>
           <h1 className="mt-5 text-2xl font-bold text-foreground">Algo deu errado</h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            {params?.error ? `Erro: ${params.error}` : "Ocorreu um erro nao especificado durante a autenticacao."}
+            {params?.error ? `Erro: ${params.error}` : "Ocorreu um erro não especificado durante a autenticação."}
           </p>
           <Button asChild className="mt-6 w-full bg-primary text-primary-foreground hover:bg-primary/90">
             <Link href="/auth/login">Voltar ao login</Link>

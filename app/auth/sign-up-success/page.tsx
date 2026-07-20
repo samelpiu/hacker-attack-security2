@@ -17,7 +17,7 @@ export default function SignUpSuccessPage() {
           </div>
           <h1 className="mt-5 text-2xl font-bold text-foreground">Conta criada!</h1>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-            Enviamos um e-mail de confirmacao para voce. Confirme seu endereco de e-mail antes de entrar na sua conta.
+            Enviamos um e-mail de confirmação para você. Confirme seu endereço de e-mail antes de entrar na sua conta.
           </p>
           <Button asChild className="mt-6 w-full bg-primary text-primary-foreground hover:bg-primary/90">
             <Link href="/auth/login">Ir para o login</Link>

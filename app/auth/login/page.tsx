@@ -38,7 +38,7 @@ export default function LoginPage() {
         <div className="rounded-2xl border border-border bg-card p-8">
           <h1 className="text-2xl font-bold text-foreground">Entrar</h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Acesse sua conta para ver seu historico de analises.
+            Acesse sua conta para ver seu histórico de análises.
           </p>
 
           <form onSubmit={handleLogin} className="mt-6 flex flex-col gap-5">
@@ -78,7 +78,7 @@ export default function LoginPage() {
           </form>
 
           <div className="mt-6 text-center text-sm text-muted-foreground">
-            Nao tem uma conta?{" "}
+            Não tem uma conta?{" "}
             <Link href="/auth/sign-up" className="font-medium text-primary underline-offset-4 hover:underline">
               Cadastre-se
             </Link>

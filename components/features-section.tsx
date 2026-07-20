@@ -11,19 +11,19 @@ const features = [
     icon: Bell,
     title: "Alertas em Tempo Real",
     description:
-      "Receba notificacoes instantaneas quando detectarmos qualquer atividade suspeita relacionada ao seu email ou numero.",
+      "Receba notificações instantâneas quando detectarmos qualquer atividade suspeita relacionada ao seu e-mail ou número.",
   },
   {
     icon: Database,
     title: "Base de Vazamentos Reais",
     description:
-      "Cruzamos seus dados com vazamentos publicos reais como LinkedIn, Facebook, Adobe e outros incidentes documentados.",
+      "Cruzamos seus dados com vazamentos públicos reais como LinkedIn, Facebook, Adobe e outros incidentes documentados.",
   },
   {
     icon: Shield,
-    title: "Protecao Proativa",
+    title: "Proteção Proativa",
     description:
-      "Recomendacoes personalizadas de seguranca baseadas no seu perfil de risco e historico de ameacas.",
+      "Recomendações personalizadas de segurança baseadas no seu perfil de risco e histórico de ameaças.",
   },
 ]
 
@@ -34,10 +34,10 @@ export function FeaturesSection() {
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-primary">Recursos</p>
           <h2 className="mt-3 text-balance text-3xl font-bold tracking-tight text-foreground lg:text-4xl">
-            Protecao completa contra ameacas digitais
+            Proteção completa contra ameaças digitais
           </h2>
           <p className="mt-4 text-pretty text-muted-foreground">
-            Nosso sistema analisa multiplas fontes de dados para garantir que sua identidade digital esta protegida.
+            Nosso sistema analisa múltiplas fontes de dados para garantir que sua identidade digital está protegida.
           </p>
         </div>
 
