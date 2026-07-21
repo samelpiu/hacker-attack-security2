@@ -1,4 +1,5 @@
 import { Shield } from "lucide-react"
+import Link from "next/link"
 
 export function Footer() {
   return (
@@ -18,30 +19,30 @@ export function Footer() {
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Produto</h4>
             <ul className="mt-3 flex flex-col gap-2">
-              <li><a href="#inicio" className="text-sm text-muted-foreground hover:text-foreground">Verificar Email</a></li>
-              <li><a href="#inicio" className="text-sm text-muted-foreground hover:text-foreground">Verificar Telefone</a></li>
-              <li><a href="#recursos" className="text-sm text-muted-foreground hover:text-foreground">Recursos</a></li>
-              <li><a href="#recursos" className="text-sm text-muted-foreground hover:text-foreground">Monitoramento</a></li>
+              <li><Link href="/#inicio" className="text-sm text-muted-foreground hover:text-foreground">Verificar Email</Link></li>
+              <li><Link href="/#inicio" className="text-sm text-muted-foreground hover:text-foreground">Verificar Telefone</Link></li>
+              <li><Link href="/#recursos" className="text-sm text-muted-foreground hover:text-foreground">Recursos</Link></li>
+              <li><Link href="/#recursos" className="text-sm text-muted-foreground hover:text-foreground">Monitoramento</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Segurança</h4>
             <ul className="mt-3 flex flex-col gap-2">
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Política de Privacidade</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Termos de Uso</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Como Proteger-se</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">FAQ</a></li>
+              <li><Link href="/privacidade" className="text-sm text-muted-foreground hover:text-foreground">Política de Privacidade</Link></li>
+              <li><Link href="/termos" className="text-sm text-muted-foreground hover:text-foreground">Termos de Uso</Link></li>
+              <li><Link href="/como-proteger" className="text-sm text-muted-foreground hover:text-foreground">Como Proteger-se</Link></li>
+              <li><Link href="/faq" className="text-sm text-muted-foreground hover:text-foreground">FAQ</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Contato</h4>
             <ul className="mt-3 flex flex-col gap-2">
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Suporte</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Reportar Ameaça</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Blog</a></li>
-              <li><a href="#" className="text-sm text-muted-foreground hover:text-foreground">Sobre Nós</a></li>
+              <li><Link href="/suporte" className="text-sm text-muted-foreground hover:text-foreground">Suporte</Link></li>
+              <li><Link href="/reportar" className="text-sm text-muted-foreground hover:text-foreground">Reportar Ameaça</Link></li>
+              <li><Link href="/blog" className="text-sm text-muted-foreground hover:text-foreground">Blog</Link></li>
+              <li><Link href="/sobre" className="text-sm text-muted-foreground hover:text-foreground">Sobre Nós</Link></li>
             </ul>
           </div>
         </div>
